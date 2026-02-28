@@ -16,7 +16,7 @@ const Hero = () => {
                 <p className='text-gray-400 text-sm'>
                     <span className='font-medium'>1,80,570</span> Jobs listed here! Your dream jobs is waiting.
                 </p>
-                <div className='mt-5 sm:mt-10'>
+                <div className='mt-5 sm:mt-10 hidden lg:block'>
                     <div className="h-auto w-auto md:border md:border-gray-200
                                     border-2 
                                     md:rounded-full w-max mx-auto overflow-hidden 
