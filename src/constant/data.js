@@ -28,107 +28,107 @@ export const navItems = [
 ]
 
 export const trendingJob = [
-   {
-        id: 1,
-        title: "Frontend React Developer",
-        company: "TechNova Solutions",
-        description: "Développement d’interfaces web modernes avec React, collaboration avec l’équipe UX/UI et intégration d’API REST ...",
-        location: "Paris, France",
-        job_type: "Full Remote",
-        monthly: 4200,
-        image: "images/",
-        bg: "bg-[#e2f6cd]"
+  {
+      id: 1,
+      title: "Frontend React Developer",
+      company: "TechNova Solutions",
+      description: "Développement d’interfaces web modernes avec React, collaboration avec l’équipe UX/UI et intégration d’API REST ...",
+      location: "Paris, France",
+      job_type: "Full Remote",
+      monthly: 4200,
+      image: "https://i.pravatar.cc/80?img=1",
+      bg: "bg-[#e2f6cd]"
   },
   {
-        id: 2,
-        title: "Backend Node.js Engineer",
-        company: "CloudSphere",
-        description: "Conception et maintenance d’API scalables, gestion des bases de données et optimisation des performances ...",
-        location: "Lyon, France",
-        job_type: "Remote Full Time",
-        monthly: 4500,
-        image: "https://example.com/images/backend-node.jpg",
-        bg: "bg-[#e9ecf8]"
+      id: 2,
+      title: "Backend Node.js Engineer",
+      company: "CloudSphere",
+      description: "Conception et maintenance d’API scalables, gestion des bases de données et optimisation des performances ...",
+      location: "Lyon, France",
+      job_type: "Remote Full Time",
+      monthly: 4500,
+      image: "https://i.pravatar.cc/80?img=2",
+      bg: "bg-[#e9ecf8]"
   },
   {
-        id: 3,
-        title: "UX/UI Designer",
-        company: "DigitalCraft Agency",
-        description: "Création de maquettes, prototypes interactifs et amélioration de l’expérience utilisateur pour applications web et mobiles ...",
-        location: "Marseille, France",
-        job_type: "Hybrid",
-        monthly: 3500,
-        image: "https://example.com/images/ux-ui-designer.jpg",
-        bg: "bg-[#e4eefa]"
+      id: 3,
+      title: "UX/UI Designer",
+      company: "DigitalCraft Agency",
+      description: "Création de maquettes, prototypes interactifs et amélioration de l’expérience utilisateur pour applications web et mobiles ...",
+      location: "Marseille, France",
+      job_type: "Hybrid",
+      monthly: 3500,
+      image: "https://i.pravatar.cc/80?img=3",
+      bg: "bg-[#e4eefa]"
   },
-]
+];
 
 export const featuredItems = [
   {
-        id: 1,
-        title: "Frontend React Developer",
-        company: "TechNova Solutions",
-        description: "Développement d’interfaces web modernes avec React, collaboration avec l’équipe UX/UI et intégration d’API REST ...",
-        location: "Paris, France",
-        job_type: "Full Remote",
-        monthly: 4200,
-        image: "https://example.com/images/frontend-react.jpg",
-        bg: "bg-white"
+      id: 1,
+      title: "Frontend React Developer",
+      company: "TechNova Solutions",
+      description: "Développement d’interfaces web modernes avec React, collaboration avec l’équipe UX/UI et intégration d’API REST ...",
+      location: "Paris, France",
+      job_type: "Full Remote",
+      monthly: 4200,
+      image: "https://i.pravatar.cc/80?img=4",
+      bg: "bg-white"
   },
   {
-        id: 2,
-        title: "Backend Node.js Engineer",
-        company: "CloudSphere",
-        description: "Conception et maintenance d’API scalables, gestion des bases de données et optimisation des performances ...",
-        location: "Lyon, France",
-        job_type: "Remote Full Time",
-        monthly: 4500,
-        image: "https://example.com/images/backend-node.jpg",
-        bg: "bg-white"
+      id: 2,
+      title: "Backend Node.js Engineer",
+      company: "CloudSphere",
+      description: "Conception et maintenance d’API scalables, gestion des bases de données et optimisation des performances ...",
+      location: "Lyon, France",
+      job_type: "Remote Full Time",
+      monthly: 4500,
+      image: "https://i.pravatar.cc/80?img=5",
+      bg: "bg-white"
   },
   {
-        id: 3,
-        title: "UX/UI Designer",
-        company: "DigitalCraft Agency",
-        description: "Création de maquettes, prototypes interactifs et amélioration de l’expérience utilisateur pour applications web et mobiles ...",
-        location: "Marseille, France",
-        job_type: "Hybrid",
-        monthly: 3500,
-        image: "https://example.com/images/ux-ui-designer.jpg",
-        bg: "bg-white"
+      id: 3,
+      title: "UX/UI Designer",
+      company: "DigitalCraft Agency",
+      description: "Création de maquettes, prototypes interactifs et amélioration de l’expérience utilisateur pour applications web et mobiles ...",
+      location: "Marseille, France",
+      job_type: "Hybrid",
+      monthly: 3500,
+      image: "https://i.pravatar.cc/80?img=6",
+      bg: "bg-white"
   },
   {
-        id: 4,
-        title: "Fullstack Developer",
-        company: "NextGen Labs",
-        description: "Développement fullstack avec Node.js et React, participation aux revues de code et amélioration continue des applications ...",
-        location: "Bordeaux, France",
-        job_type: "Full Remote",
-        monthly: 4800,
-        image: "https://example.com/images/fullstack-developer.jpg",
-        bg: "bg-white"
+      id: 4,
+      title: "Fullstack Developer",
+      company: "NextGen Labs",
+      description: "Développement fullstack avec Node.js et React, participation aux revues de code et amélioration continue des applications ...",
+      location: "Bordeaux, France",
+      job_type: "Full Remote",
+      monthly: 4800,
+      image: "https://i.pravatar.cc/80?img=7",
+      bg: "bg-white"
   },
   {
-        id: 5,
-        title: "Data Analyst",
-        company: "Insight Analytics",
-        description: "Analyse de données, création de dashboards interactifs et support aux décisions stratégiques avec SQL et Python ...",
-        location: "Toulouse, France",
-        job_type: "Hybrid",
-        monthly: 4000,
-        image: "https://example.com/images/data-analyst.jpg",
-        bg: "bg-white"
+      id: 5,
+      title: "Data Analyst",
+      company: "Insight Analytics",
+      description: "Analyse de données, création de dashboards interactifs et support aux décisions stratégiques avec SQL et Python ...",
+      location: "Toulouse, France",
+      job_type: "Hybrid",
+      monthly: 4000,
+      image: "https://i.pravatar.cc/80?img=8",
+      bg: "bg-white"
   },
   {
-        id: 6,
-        title: "DevOps Engineer",
-        company: "CloudOps Solutions",
-        description: "Automatisation des pipelines CI/CD, surveillance des infrastructures cloud et optimisation des déploiements ...",
-        location: "Nice, France",
-        job_type: "Remote Full Time",
-        monthly: 4700,
-        image: "https://example.com/images/devops-engineer.jpg",
-        bg: "bg-white"
+      id: 6,
+      title: "DevOps Engineer",
+      company: "CloudOps Solutions",
+      description: "Automatisation des pipelines CI/CD, surveillance des infrastructures cloud et optimisation des déploiements ...",
+      location: "Nice, France",
+      job_type: "Remote Full Time",
+      monthly: 4700,
+      image: "https://i.pravatar.cc/80?img=9",
+      bg: "bg-white"
   },
 ];
 
