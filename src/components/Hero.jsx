@@ -12,7 +12,7 @@ const Hero = () => {
         <div className="container">
             {/* CONTENT BLOCK */}
             <div className='text-center pt-12 md:pt-16'>
-                <h1 className='leading-relaxed text-5xl md:text-6xl lg:text-7xl font-bold mb-4 sm:mb-8 sm:leading-auto'>Get The Right Job <br /> You Deserve.</h1>
+                <h1 className='text-5xl md:text-6xl lg:text-7xl font-bold mb-4 sm:mb-8 sm:leading-auto'>Get The Right Job <br /> You Deserve.</h1>
                 <p className='text-gray-400 text-sm'>
                     <span className='font-medium'>1,80,570</span> Jobs listed here! Your dream jobs is waiting.
                 </p>
