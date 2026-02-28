@@ -57,7 +57,7 @@ const Most = () => {
                     et échangez directement avec des recruteurs. Notre application simplifie votre recherche
                     d’emploi et vous aide à trouver plus vite l’opportunité qui correspond à vos ambitions.
                 </p>
-                <Button label='Rejoignez-nous dès aujourd’hui' className='bg-primary font-medium px-5 py-2 border border-gray-100 sm:px-6 sm:py-3 rounded-full w-max hover:bg-transparent transition-colors duration-300' />
+                <Button label='Rejoignez-nous dès aujourd’hui' className='mx-auto md:mx-0 bg-primary font-medium px-5 py-2 border border-gray-100 sm:px-6 sm:py-3 rounded-full w-max hover:bg-transparent transition-colors duration-300' />
             </div>
             <div className='grid gap-6 sm:gap-10 md:grid-cols-2 md:gap-15 lg:gap-20'>
                 <div className='w-full h-full overflow-hidden border border-gray-50 rounded-2xl card-wrapper flex'>
