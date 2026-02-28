@@ -76,7 +76,7 @@ const plateforms = [
             {/* HEADER */}
             <div className='mb-1 py-6 md:py-8 flex items-center justify-between'>
                 <h2 className='text-2xl sm:text-3xl font-bold'>One plateform Many Solutions</h2>
-                <span className='flex items-center gap-2'>
+                <span className='hidden lg:flex items-center gap-2'>
                     <Links path="#" label='See All Plateform' />
                     <ArrowRight size={20} className='hidden lg:block' />
                 </span>

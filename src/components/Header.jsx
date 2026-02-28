@@ -44,7 +44,7 @@ const Header = () => {
             </ul>
             {/* BUTTON */}
             <div className='flex items-center space-x-3 lg:space-x-0'>
-                <Button label='Register Now' className='bg-primary font-medium px-5 py-2 sm:px-6 sm:py-3 rounded-full' />
+                <Button label='Register Now' className='hidden md:block bg-primary font-medium px-5 py-2 sm:px-6 sm:py-3 rounded-full' />
                 <Menu className='lg:hidden cursor-pointer text-[#003b4e]' />
             </div>
         </nav>

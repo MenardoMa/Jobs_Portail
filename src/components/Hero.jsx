@@ -12,7 +12,7 @@ const Hero = () => {
         <div className="container">
             {/* CONTENT BLOCK */}
             <div className='text-center pt-12 md:pt-16'>
-                <h1 className='text-5xl md:text-6xl lg:text-7xl font-bold mb-4 sm:mb-8 leading-auto'>Get The Right Job <br /> You Deserve.</h1>
+                <h1 className='leading-relaxed text-5xl md:text-6xl lg:text-7xl font-bold mb-4 sm:mb-8 sm:leading-auto'>Get The Right Job <br /> You Deserve.</h1>
                 <p className='text-gray-400 text-sm'>
                     <span className='font-medium'>1,80,570</span> Jobs listed here! Your dream jobs is waiting.
                 </p>
@@ -51,7 +51,7 @@ const Hero = () => {
                  {/* HEADER */}
                 <div className='mb-1 py-6 md:py-8 flex items-center justify-between'>
                     <h2 className='text-2xl sm:text-3xl font-bold'>Trending Jobs</h2>
-                    <span className='flex items-center gap-2'>
+                    <span className='hidden lg:flex items-center gap-2'>
                         <Links path="#" label='See All Jobs' />
                         <ArrowRight size={20} />
                     </span>

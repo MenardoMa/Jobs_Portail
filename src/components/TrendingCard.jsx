@@ -6,7 +6,7 @@ const TrendingCard = ({ title, className, company, description, location, job_ty
   return (
     <div className={`${className} rounded-lg relative`}>
         <div className='p-4 md:p-5 relative'>
-            <div className='absolute right-7 top-4 h-10 w-10 overflow-hidden border border-zinc-200 rounded-sm bg-white flex items-center justify-center'>
+            <div className='hidden md:block absolute right-7 top-4 h-10 w-10 overflow-hidden border border-zinc-200 rounded-sm bg-white flex items-center justify-center'>
                 <img 
                     src={image}
                     height={40}

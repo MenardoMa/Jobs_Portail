@@ -50,7 +50,7 @@ const Most = () => {
                 </div>
             </div>
 
-            <div className='grid gap-3 sm:gap-5'>
+            <div className='text-center md:text-left grid gap-3 sm:gap-5'>
                 <h2 className='text-3xl sm:text-4xl md:text-5xl leading-[1.3] font-bold'>Pourquoi rejoindre notre application Job Portail pour booster votre carrière.</h2>
                 <p className='text-sm text-gray-400'>
                     Accédez rapidement à des offres adaptées à votre profil, recevez des alertes personnalisées 
